@@ -1,0 +1,2 @@
+[console_scripts]
+reddit-recent-finder = reddit_recent_finder.cli:main
